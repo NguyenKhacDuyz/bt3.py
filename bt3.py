@@ -1,6 +1,5 @@
 # ==========================================
 # Bài thực hành 3: Co-working Space API
-# Sinh viên: Bùi Minh Hiếu - n25dtcn020
 # ==========================================
 
 from fastapi import FastAPI, HTTPException, Query, status, Response
